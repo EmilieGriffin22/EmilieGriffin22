@@ -11,7 +11,7 @@ I do my best work in the layer where software meets the network — building pro
  
 ## What I've Built
  
-My strongest work isn't in this profile, and for good reason. My master's capstone is a live client's administrative codebase. My automated testing suites and document ingestion process are actively used in enterprise settings. The protocol implementations are coursework for classes my own department still assigns. And I TA in that department. So instead of dumping code I can't publish, here's what the work actually was:
+My strongest work isn't in this profile, and for good reason. My master's capstone is a live client's administrative codebase. My automated testing suites and document ingestion process are actively used in enterprise settings. The protocol implementations are coursework for classes my own department still assigns. And I TA in that department. So instead of dumping code I can't publish, here's what the work actually was — plus the one project I _can_ open-source.
  
 ### Vulnerability assessment and hardening — master's capstone, live client
 Assessed a production Django backend and patched 12 real vulnerabilities: unauthenticated endpoints, missing rate limiting, and a complete lack of access-control separation between employee groups. Built token-based auth compatible with the client's iOS app, a 50+ permission RBAC framework, and rate limiting across every endpoint.
@@ -35,6 +35,13 @@ Full node lifecycle, routing table management, and iterative FIND_NODE with faul
 
 ### Multi-agent LLM pipeline — TechBuffalo Design Challenge with 43North  
 Led a 3-agent pipeline (Anthropic Claude, Google Gemini) that ingests prospecting email, extracts structured startup profiles, and matches them against a partner network. Built two-tier model routing with prompt caching and token budgets so the whole thing could be tested end to end for free.
+
+## Open Source
+
+### [DeiceBUF](https://github.com/EmilieGriffin22/DeiceBUF) — multi-agent RL for airport winter operations
+A multi-agent reinforcement learning environment that replays real Buffalo Niagara snowstorms — BTS flight schedules, ASOS weather, FAA holdover tables — to answer one question: should deicing crews keep working at the gates, or move to a central pad by the runway? Crews are trained with MAPPO, which I implemented from scratch in PyTorch, and benchmarked against dispatch heuristics on 550 unseen storm windows. Every policy faces the identical storm, and a state validator checks the simulation's invariants on every tick.
+
+The answer turned out to be structural, not learned: the pad lifts departures by nearly 10 points and cuts wheels-up delay by 22 minutes, while MAPPO never beat a hand-written fluid rule. Different domain, same habit as the rest of my work: build the system, then test it hard enough to find where the assumptions break.
  
 ---
  
@@ -42,7 +49,7 @@ Led a 3-agent pipeline (Anthropic Claude, Google Gemini) that ingests prospectin
 
 **Languages** C#, Python, Go, C, Java, SQL, Bash  
 **Security** Splunk, Wireshark, tcpdump, Snort, Nmap, Metasploit, Anomali ThreatStream, MITRE ATT&CK, Grafana  
-**Frameworks & Tools** .NET / ASP.NET, Django, Flask, REST APIs, Cypress, Automic  
+**Frameworks & Tools** .NET / ASP.NET, Django, Flask, REST APIs, Cypress, Automic, PyTorch  
 **Platforms** Linux, Windows, Docker, Git, Active Directory  
  
 ---
